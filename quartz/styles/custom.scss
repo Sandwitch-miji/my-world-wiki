@@ -1,3 +1,27 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+/* 萌娘百科风格黑幕 */
+.heimu {
+  background-color: #252525;
+  color: #252525;
+  padding: 0 4px;
+  border-radius: 3px;
+  transition: color 0.15s ease;
+}
+
+.heimu:hover,
+.heimu:active,
+.heimu:focus {
+  color: #ffffff;
+}
+
+.heimu a {
+  color: #252525;
+}
+
+.heimu:hover a,
+.heimu:active a {
+  color: #7cc4ff;
+}

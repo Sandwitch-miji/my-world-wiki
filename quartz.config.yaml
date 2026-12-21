@@ -11,7 +11,9 @@ configuration:
   ignorePatterns:
     - private
     - templates
+    - _templates
     - .obsidian
+    
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
